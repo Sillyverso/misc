@@ -2,19 +2,20 @@ pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2
 
 
 
-1 of 1 error
-Next.js (14.2.25) is outdated (learn more)
-
-Unhandled Runtime Error
-Error: API request failed with status 500
-
-Source
-src/app/page.tsx (57:11) @ handleSearch
-
-  55 |     const body = await response.json();
-  56 |     console.log(body);
-> 57 |     throw new Error(`API request failed with status ${response.status}`);
-     |           ^
-  58 |   }
-  59 |
-  60 |   const { results } = await response.json();
+legal-semantic-search
+docs
+img
+src
+.env
+.eslintrc.json
+README.md
+components.json
+next.config.mjs
+package-lock.json
+package.json
+pnpm-lock.yaml
+postcss.config.mjs
+tailwind.config.ts
+tsconfig.json
+README.md
+package-lock.json
