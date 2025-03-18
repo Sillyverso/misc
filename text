@@ -2,46 +2,19 @@ pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2
 
 
 
-Fixing the Dependency Conflict (ERESOLVE)
+1 of 1 error
+Next.js (14.2.25) is outdated (learn more)
 
-Your npm install is failing because of a dependency conflict between ignore@7.0.3 and @langchain/community@0.2.33, which expects ignore@^5.2.0.
+Unhandled Runtime Error
+Error: API request failed with status 500
 
-⸻
+Source
+src/app/page.tsx (57:11) @ handleSearch
 
-Solution: Install with --legacy-peer-deps
-
-Run the following command to force npm to resolve dependencies without strict conflicts:
-
-npm install --legacy-peer-deps
-
-Then, try running the dev server again:
-
-npm run dev
-
-
-
-⸻
-
-Alternative Solution: Use --force (If Needed)
-
-If the above command doesn’t work, try:
-
-npm install --force
-
-This forces npm to install dependencies even if they have conflicts.
-
-⸻
-
-Why This Happens?
-	•	@langchain/community@0.2.33 expects ignore@^5.2.0, but langchain@0.2.20 is pulling ignore@7.0.3, causing a mismatch.
-	•	--legacy-peer-deps tells npm to ignore strict peer dependency rules.
-	•	--force installs the latest versions regardless of conflicts (not recommended unless necessary).
-
-⸻
-
-Next Steps
-	1.	Run npm install --legacy-peer-deps
-	2.	Run npm run dev
-	3.	If the issue persists, try npm install --force
-
-Let me know if you need further help!
+  55 |     const body = await response.json();
+  56 |     console.log(body);
+> 57 |     throw new Error(`API request failed with status ${response.status}`);
+     |           ^
+  58 |   }
+  59 |
+  60 |   const { results } = await response.json();
