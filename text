@@ -1,49 +1,79 @@
 pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2zyKxBKgv1B4VSr7Jq3b3QcG4MBbbnNUPd2zHjG3G5PMoLf
 
 
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ 
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ ls -l /workspaces/EU_VAT_Case_Law_Semantic_Search
-total 12
--rw-rw-rw-  1 codespace codespace   33 Mar 18 10:35 README.md
-drwxrwxrwx+ 5 codespace codespace 4096 Mar 18 10:17 legal-semantic-search
--rw-rw-rw-  1 codespace codespace  110 Mar 18 10:31 package-lock.json
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ git status
-On branch main
-Your branch is up to date with 'origin/main'.
+Fixing Your Setup
 
-Untracked files:
-  (use "git add <file>..." to include in what will be committed)
-        legal-semantic-search/
-        package-lock.json
+Issue 1: You’re in the Wrong Directory
 
-nothing added to commit but untracked files present (use "git add" to track)
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd /workspaces/EU_VAT_Case_Law_Semantic_Search
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ ls -l /workspaces/EU_VAT_Case_Law_Semantic_Search
-total 12
--rw-rw-rw-  1 codespace codespace   33 Mar 18 10:35 README.md
-drwxrwxrwx+ 5 codespace codespace 4096 Mar 18 10:17 legal-semantic-search
--rw-rw-rw-  1 codespace codespace  110 Mar 18 10:31 package-lock.json
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ git status
-On branch main
-Your branch is up to date with 'origin/main'.
+Your package.json is inside legal-semantic-search/, not in the root (/workspaces/EU_VAT_Case_Law_Semantic_Search).
 
-nothing to commit, working tree clean
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm run dev
-npm error code ENOENT
-npm error syscall open
-npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
-npm error errno -2
-npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
-npm error enoent This is related to npm not being able to find a file.
-npm error enoent
-npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_42_09_076Z-debug-0.log
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd legal-semantic-search
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ nmp install
-bash: nmp: command not found
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ npm run dev
+Solution:
 
-> Legal semantic search sample app@0.1.0 dev
-> next dev
+Move into the correct directory and install dependencies:
 
-sh: 1: next: not found
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ 
+cd /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search
+npm install
+npm run dev
+
+
+
+⸻
+
+Issue 2: next Not Found
+
+The error sh: 1: next: not found means dependencies were not installed. This usually happens if node_modules is missing.
+
+Solution:
+
+Make sure you install dependencies properly:
+
+rm -rf node_modules package-lock.json
+npm install
+npm run dev
+
+
+
+⸻
+
+Issue 3: Typo in Command (nmp instead of npm)
+
+In your logs, you typed nmp install. The correct command is:
+
+npm install
+
+
+
+⸻
+
+Final Steps to Fix Everything
+	1.	Navigate to the right directory:
+
+cd /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search
+
+
+	2.	Remove any broken dependencies and reinstall:
+
+rm -rf node_modules package-lock.json
+npm install
+
+
+	3.	Run your dev server:
+
+npm run dev
+
+
+
+⸻
+
+If Issues Persist
+
+If npm install still fails, check your Node.js version:
+
+node -v
+
+Ensure it’s at least version 18. If not, update using:
+
+nvm install 18
+nvm use 18
+
+Let me know if you still face issues!
