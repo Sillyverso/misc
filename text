@@ -1,8 +1,14 @@
 pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2zyKxBKgv1B4VSr7Jq3b3QcG4MBbbnNUPd2zHjG3G5PMoLf
 
 
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd EU_VAT_Case_Law_Semantic_Search
-bash: cd: EU_VAT_Case_Law_Semantic_Search: No such file or directory
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd workspaces/EU_VAT_Case_Law_Semantic_Search
-bash: cd: workspaces/EU_VAT_Case_Law_Semantic_Search: No such file or directory
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd /workspaces/EU_VAT_Case_Law_Semantic_Search
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm run dev
+npm error code ENOENT
+npm error syscall open
+npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_23_11_934Z-debug-0.log
 @Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ 
