@@ -1,42 +1,68 @@
 pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2zyKxBKgv1B4VSr7Jq3b3QcG4MBbbnNUPd2zHjG3G5PMoLf
 
 
+It looks like your package.json file is missing or inaccessible, even though you previously said it exists. Let’s troubleshoot and fix this.
+
+⸻
+
+1. Verify That package.json Exists
+
+Run:
+
+ls -l /workspaces/EU_VAT_Case_Law_Semantic_Search
+
+If package.json is missing, the repository might not have cloned properly.
+
+⸻
+
+2. Check for Hidden Git Issues
+
+Try:
+
+git status
+
+If there are uncommitted changes or missing files, try resetting:
+
+git restore .
+git pull origin main
 
 
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ rm -rf node_modules package-lock.json
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm install
-npm error code ENOENT
-npm error syscall open
-npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
-npm error errno -2
-npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
-npm error enoent This is related to npm not being able to find a file.
-npm error enoent
-npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_30_27_220Z-debug-0.log
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npx next --version
-Need to install the following packages:
-next@15.2.3
-Ok to proceed? (y) y
 
-Next.js v15.2.3
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npx next --version
-Next.js v15.2.3
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm install
-npm error code ENOENT
-npm error syscall open
-npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
-npm error errno -2
-npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
-npm error enoent This is related to npm not being able to find a file.
-npm error enoent
-npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_31_21_915Z-debug-0.log
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm run dev
-npm error code ENOENT
-npm error syscall open
-npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
-npm error errno -2
-npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
-npm error enoent This is related to npm not being able to find a file.
-npm error enoent
-npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_31_42_317Z-debug-0.log
-@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ 
+⸻
+
+3. Re-clone the Repository (If package.json is Missing)
+
+If package.json is missing, you may need to re-clone the repo:
+
+cd /workspaces
+rm -rf EU_VAT_Case_Law_Semantic_Search
+git clone <your-repo-url> EU_VAT_Case_Law_Semantic_Search
+cd EU_VAT_Case_Law_Semantic_Search
+npm install
+npm run dev
+
+
+
+⸻
+
+4. Check File System Permissions
+
+Try:
+
+ls -l
+
+If package.json exists but has incorrect permissions, fix it:
+
+chmod 644 package.json
+
+
+
+⸻
+
+5. Try Running in a Fresh Codespace
+
+If nothing works, try creating a new GitHub Codespace for the repository.
+
+⸻
+
+Let me know what happens when you check ls -l in your project directory!
