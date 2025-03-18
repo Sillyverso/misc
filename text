@@ -1,11 +1,42 @@
 pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2zyKxBKgv1B4VSr7Jq3b3QcG4MBbbnNUPd2zHjG3G5PMoLf
 
 
-rm -rf node_modules package-lock.json
-npm install
-npm run dev
 
-npx next --version
 
-npm install next
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ rm -rf node_modules package-lock.json
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm install
+npm error code ENOENT
+npm error syscall open
+npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_30_27_220Z-debug-0.log
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npx next --version
+Need to install the following packages:
+next@15.2.3
+Ok to proceed? (y) y
 
+Next.js v15.2.3
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npx next --version
+Next.js v15.2.3
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm install
+npm error code ENOENT
+npm error syscall open
+npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_31_21_915Z-debug-0.log
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ npm run dev
+npm error code ENOENT
+npm error syscall open
+npm error path /workspaces/EU_VAT_Case_Law_Semantic_Search/package.json
+npm error errno -2
+npm error enoent Could not read package.json: Error: ENOENT: no such file or directory, open '/workspaces/EU_VAT_Case_Law_Semantic_Search/package.json'
+npm error enoent This is related to npm not being able to find a file.
+npm error enoent
+npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_31_42_317Z-debug-0.log
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ 
