@@ -1,79 +1,52 @@
 pa-e_M1gAHBz_7tX1U3Y-J1C92sAbgxYXtuArkgXJ_aeli89588pcsk_4ZVafq_RPVj4H1gzvKuKDTt2zyKxBKgv1B4VSr7Jq3b3QcG4MBbbnNUPd2zHjG3G5PMoLf
 
 
-Fixing Your Setup
 
-Issue 1: You’re in the Wrong Directory
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search (main) $ cd legal-semantic-search
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ nmp install
+bash: nmp: command not found
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ npm run dev
 
-Your package.json is inside legal-semantic-search/, not in the root (/workspaces/EU_VAT_Case_Law_Semantic_Search).
+> Legal semantic search sample app@0.1.0 dev
+> next dev
 
-Solution:
-
-Move into the correct directory and install dependencies:
-
-cd /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search
-npm install
-npm run dev
-
-
-
-⸻
-
-Issue 2: next Not Found
-
-The error sh: 1: next: not found means dependencies were not installed. This usually happens if node_modules is missing.
-
-Solution:
-
-Make sure you install dependencies properly:
-
-rm -rf node_modules package-lock.json
-npm install
-npm run dev
-
-
-
-⸻
-
-Issue 3: Typo in Command (nmp instead of npm)
-
-In your logs, you typed nmp install. The correct command is:
-
-npm install
-
-
-
-⸻
-
-Final Steps to Fix Everything
-	1.	Navigate to the right directory:
-
-cd /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search
-
-
-	2.	Remove any broken dependencies and reinstall:
-
-rm -rf node_modules package-lock.json
-npm install
-
-
-	3.	Run your dev server:
-
-npm run dev
-
-
-
-⸻
-
-If Issues Persist
-
-If npm install still fails, check your Node.js version:
-
-node -v
-
-Ensure it’s at least version 18. If not, update using:
-
-nvm install 18
-nvm use 18
-
-Let me know if you still face issues!
+sh: 1: next: not found
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ cd /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ npm install
+npm error code ERESOLVE
+npm error ERESOLVE unable to resolve dependency tree
+npm error
+npm error While resolving: Legal semantic search sample app@0.1.0
+npm error Found: ignore@7.0.3
+npm error node_modules/ignore
+npm error   peerOptional ignore@"*" from langchain@0.2.20
+npm error   node_modules/langchain
+npm error     langchain@"^0.2.3" from the root project
+npm error     langchain@"~0.2.3" from @langchain/community@0.2.33
+npm error     node_modules/@langchain/community
+npm error       @langchain/community@"^0.2.4" from the root project
+npm error     1 more (@getzep/zep-cloud)
+npm error   ignore@"^7.0.0" from node-llama-cpp@3.6.0
+npm error   node_modules/node-llama-cpp
+npm error     peerOptional node-llama-cpp@"*" from @langchain/community@0.2.33
+npm error     node_modules/@langchain/community
+npm error       @langchain/community@"^0.2.4" from the root project
+npm error     peerOptional node-llama-cpp@"*" from langchain@0.2.20
+npm error     node_modules/langchain
+npm error       langchain@"^0.2.3" from the root project
+npm error       2 more (@langchain/community, @getzep/zep-cloud)
+npm error
+npm error Could not resolve dependency:
+npm error peerOptional ignore@"^5.2.0" from @langchain/community@0.2.33
+npm error node_modules/@langchain/community
+npm error   @langchain/community@"^0.2.4" from the root project
+npm error
+npm error Fix the upstream dependency conflict, or retry
+npm error this command with --force or --legacy-peer-deps
+npm error to accept an incorrect (and potentially broken) dependency resolution.
+npm error
+npm error
+npm error For a full report see:
+npm error /home/codespace/.npm/_logs/2025-03-18T10_50_06_422Z-eresolve-report.txt
+npm error A complete log of this run can be found in: /home/codespace/.npm/_logs/2025-03-18T10_50_06_422Z-debug-0.log
+@Sillyverso ➜ /workspaces/EU_VAT_Case_Law_Semantic_Search/legal-semantic-search (main) $ 
